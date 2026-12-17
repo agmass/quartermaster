@@ -31,7 +31,7 @@ public class ColorCritParticle extends SingleQuadParticle {
 
     @Override
     public float getQuadSize(float f) {
-        return this.quadSize * Mth.clamp((this.age + f) / this.lifetime * 32.0F, 0.0F, 1.0F);
+        return this.quadSize * Math.clamp((this.age + f) / this.lifetime * 32.0F, 0.0F, 1.0F);
     }
 
     @Override

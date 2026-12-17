@@ -8,7 +8,10 @@ import net.minecraft.client.gui.GuiGraphics;
 //? } else {
 /*import net.minecraft.client.gui.GuiGraphics;
 *///? }
+//? if <26.4
 import net.minecraft.client.renderer.RenderPipelines;
+//? if >=26.4
+//import net.minecraft.client.gui.GuiPipeline;
 import net.minecraft.util.EasingType;
 import net.minecraft.util.Mth;
 import net.minecraft.world.entity.player.Player;
@@ -25,7 +28,12 @@ public class WoundHudElement implements HudElement {
 
     @Override
     //? >=26.1 {
-    /*public void extractRenderState(GuiGraphics guiGraphics, DeltaTracker deltaTracker) {
+    /*public void extractRenderState(GuiGraphics guiGraphics
+                                   //? if <26.4
+                                   , DeltaTracker deltaTracker
+    ) {
+        //? if >=26.4
+        //DeltaTracker deltaTracker = guiGraphics.deltaTracker();
     *///? } else {
     public void render(GuiGraphics guiGraphics, DeltaTracker deltaTracker) {
     //?}
@@ -41,7 +49,10 @@ public class WoundHudElement implements HudElement {
                 guiGraphics.pose().pushMatrix();
                 guiGraphics.pose().translate(x, y);
                 guiGraphics.blitSprite(
+                        //? if <26.4
                         RenderPipelines.GUI_TEXTURED,
+                        //? if >=26.4
+                        //GuiPipeline.TEXTURED,
                         QMIdentifier.of("hud/wound_indicator").id,
                         -8,
                         -8,

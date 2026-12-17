@@ -1,0 +1,16 @@
+{
+  "values": [
+    {
+      "id": "quartermaster:flintlock",
+      "required": false
+    },
+    {
+      "id": "minecraft:bow",
+      "required": false
+    },
+    {
+      "id": "minecraft:crossbow",
+      "required": false
+    }
+  ]
+}

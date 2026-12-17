@@ -71,7 +71,7 @@ public class SicklesItem extends EnchantableQMItem implements CustomHitSounds {
             return 1;
         }
         if (source.getAttribute(Attributes.ENTITY_INTERACTION_RANGE) != null) {
-            return Mth.clamp(easeOutQuart((float) (1.0 - (source.distanceTo(victim) / source.getAttribute(Attributes.ENTITY_INTERACTION_RANGE).getValue()))),0,1);
+            return Math.clamp(easeOutQuart((float) (1.0 - (source.distanceTo(victim) / source.getAttribute(Attributes.ENTITY_INTERACTION_RANGE).getValue()))),0,1);
         }
         return 1;
     }

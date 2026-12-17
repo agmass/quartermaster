@@ -35,7 +35,9 @@ public abstract class SickleRangedDamageMixin extends Entity {
 						victim.setDeltaMovement(oldVelocity);
 						return b;
 					}
-					if (damage > 2) {
+					if (damage > 4) {
+						//? if >=26.4
+						//victim.damageCooldownTime = 0;
 						//? if >=26.3
 						//victim.setInvulnerableTime(0);
 						//? if <26.3

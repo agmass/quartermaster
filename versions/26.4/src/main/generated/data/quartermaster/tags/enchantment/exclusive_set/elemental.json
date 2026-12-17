@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "quartermaster:frost_aspect",
+      "required": false
+    },
+    {
+      "id": "minecraft:fire_aspect",
+      "required": false
+    }
+  ]
+}

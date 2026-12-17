@@ -1,0 +1,18 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:registry_contains",
+      "registry": "minecraft:item",
+      "values": [
+        "quartermaster:netherite_estoc"
+      ]
+    }
+  ],
+  "type": "minecraft:smithing_transform",
+  "addition": "#minecraft:netherite_tool_materials",
+  "base": "quartermaster:diamond_estoc",
+  "result": {
+    "id": "quartermaster:netherite_estoc"
+  },
+  "template": "minecraft:netherite_upgrade_smithing_template"
+}

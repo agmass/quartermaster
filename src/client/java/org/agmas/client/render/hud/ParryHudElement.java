@@ -8,7 +8,10 @@ import net.minecraft.client.Minecraft;
 *///? } else {
 import net.minecraft.client.gui.GuiGraphics;
 //? }
+//? if <26.4
 import net.minecraft.client.renderer.RenderPipelines;
+//? if >=26.4
+//import net.minecraft.client.gui.GuiPipeline;
 import net.minecraft.world.entity.player.Player;
 import org.agmas.item.RapierItem;
 import org.agmas.porting.QMIdentifier;
@@ -22,7 +25,12 @@ public class ParryHudElement implements HudElement {
 
     @Override
     //? >=26.1 {
-    /*public void extractRenderState(GuiGraphics guiGraphics, DeltaTracker deltaTracker) {
+    /*public void extractRenderState(GuiGraphics guiGraphics
+                                   //? if <26.4
+                                   , DeltaTracker deltaTracker
+    ) {
+        //? if >=26.4
+        //DeltaTracker deltaTracker = guiGraphics.deltaTracker();
     *///? } else {
     public void render(GuiGraphics guiGraphics, DeltaTracker deltaTracker) {
     //?}
@@ -31,7 +39,10 @@ public class ParryHudElement implements HudElement {
 
         if (player.getUseItem().getItem() instanceof RapierItem) {
             guiGraphics.blitSprite(
+                    //? if <26.4
                     RenderPipelines.GUI_TEXTURED,
+                    //? if >=26.4
+                    //GuiPipeline.TEXTURED,
                     QMIdentifier.of("hud/rapier_parry_indicator").id,
                     guiGraphics.guiWidth() / 2 - 9,
                     guiGraphics.guiHeight() / 2 - 20,

@@ -28,7 +28,12 @@ public class DeadlockLikeStatusHudElement implements HudElement {
     }
     @Override
     //? >=26.1 {
-    /*public void extractRenderState(GuiGraphics guiGraphics, DeltaTracker deltaTracker) {
+    /*public void extractRenderState(GuiGraphics guiGraphics
+                                   //? if <26.4
+                                   , DeltaTracker deltaTracker
+    ) {
+        //? if >=26.4
+        //DeltaTracker deltaTracker = guiGraphics.deltaTracker();
     *///? } else {
     public void render(GuiGraphics guiGraphics, DeltaTracker deltaTracker) {
     //?}

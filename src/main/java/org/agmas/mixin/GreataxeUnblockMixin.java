@@ -7,17 +7,11 @@ import net.minecraft.world.damagesource.DamageSource;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.LivingEntity;
-import net.minecraft.world.item.ItemStack;
-import net.minecraft.world.item.enchantment.EnchantmentHelper;
 import net.minecraft.world.level.Level;
-import org.agmas.init.ModComponents;
-import org.agmas.init.ModEnchants;
-import org.agmas.init.ModSounds;
-import org.agmas.init.tag.ModTags;
 import org.agmas.item.GreataxeItem;
-import org.agmas.item.MorningstarItem;
 import org.spongepowered.asm.mixin.Mixin;
-import org.spongepowered.asm.mixin.Shadow;
+
+import java.util.Optional;
 
 @Mixin(LivingEntity.class)
 public abstract class GreataxeUnblockMixin extends Entity {
@@ -28,8 +22,17 @@ public abstract class GreataxeUnblockMixin extends Entity {
     }
 
     @WrapMethod(method = "applyItemBlocking")
-    public float greataxeBlock(ServerLevel serverLevel, DamageSource damageSource, float f, Operation<Float> original) {
-        return GreataxeItem.modifyBlockDamage((LivingEntity)(Object)this, serverLevel,damageSource,original.call(serverLevel,damageSource,f));
+    //? if <26.4
+    public float greataxeBlock(ServerLevel serverLevel, DamageSource damageSource, float f, Operation<Float> original) { return
+    //? if >=26.4
+    //public Optional<Float> greataxeBlock(ServerLevel serverLevel, DamageSource damageSource, float f, Operation<Optional<Float>> original) { return Optional.of(
+         GreataxeItem.modifyBlockDamage((LivingEntity)(Object)this, serverLevel,damageSource,original.call(serverLevel,damageSource,f)
+         //? if >=26.4
+                         //.orElseGet(()->0f)
+         )
+            //? if >=26.4
+            //)
+            ;
     }
 
 

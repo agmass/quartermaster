@@ -1,0 +1,40 @@
+{
+  "values": [
+    {
+      "id": "quartermaster:morningstar",
+      "required": false
+    },
+    {
+      "id": "quartermaster:bamboo_morningstar",
+      "required": false
+    },
+    {
+      "id": "quartermaster:wooden_morningstar",
+      "required": false
+    },
+    {
+      "id": "quartermaster:stone_morningstar",
+      "required": false
+    },
+    {
+      "id": "quartermaster:copper_morningstar",
+      "required": false
+    },
+    {
+      "id": "quartermaster:iron_morningstar",
+      "required": false
+    },
+    {
+      "id": "quartermaster:golden_morningstar",
+      "required": false
+    },
+    {
+      "id": "quartermaster:diamond_morningstar",
+      "required": false
+    },
+    {
+      "id": "quartermaster:netherite_morningstar",
+      "required": false
+    }
+  ]
+}

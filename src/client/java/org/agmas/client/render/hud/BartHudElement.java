@@ -6,7 +6,10 @@ import net.fabricmc.loader.impl.util.log.LogCategory;
 import net.minecraft.client.DeltaTracker;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.GuiGraphics;
+//? if <26.4
 import net.minecraft.client.renderer.RenderPipelines;
+//? if >=26.4
+//import net.minecraft.client.gui.GuiPipeline;
 import net.minecraft.core.Holder;
 import net.minecraft.locale.Language;
 import net.minecraft.network.chat.Component;
@@ -33,7 +36,12 @@ public class BartHudElement implements HudElement {
     public float superBart = 0;
     @Override
     //? >=26.1 {
-    /*public void extractRenderState(GuiGraphics guiGraphics, DeltaTracker deltaTracker) {
+    /*public void extractRenderState(GuiGraphics guiGraphics
+           //? if <26.4
+           , DeltaTracker deltaTracker
+    ) {
+        //? if >=26.4
+        //DeltaTracker deltaTracker = guiGraphics.deltaTracker();
     *///? } else {
     public void render(GuiGraphics guiGraphics, DeltaTracker deltaTracker) {
     //?}
@@ -91,7 +99,10 @@ public class BartHudElement implements HudElement {
                 guiGraphics.pose().scale(Mth.lerp(EasingType.IN_BOUNCE.apply((supestBart-90)/60f), 1, 3));
             }
             guiGraphics.blitSprite(
+                    //? if <26.4
                     RenderPipelines.GUI_TEXTURED,
+                    //? if >=26.4
+                    //GuiPipeline.TEXTURED,
                     QMIdentifier.of("hud/bart").id,
                     -100,
                     -149,

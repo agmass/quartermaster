@@ -1,0 +1,24 @@
+{
+  "values": [
+    {
+      "id": "quartermaster:wooden_morningstar",
+      "required": false
+    },
+    {
+      "id": "quartermaster:wooden_greataxe",
+      "required": false
+    },
+    {
+      "id": "quartermaster:wooden_warhammer",
+      "required": false
+    },
+    {
+      "id": "minecraft:wooden_axe",
+      "required": false
+    },
+    {
+      "id": "minecraft:wooden_spear",
+      "required": false
+    }
+  ]
+}

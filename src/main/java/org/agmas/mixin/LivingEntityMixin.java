@@ -114,7 +114,10 @@ public abstract class LivingEntityMixin extends Entity {
 
 					if (getAttached(ModAttachments.WARHAMMER_CAST_TIME) == 19) {
 						ServerLevel level = (ServerLevel) level();
+						//? if <26.4
 						level().playSound(null, getX(),getY(),getZ(), SoundEvents.ANVIL_FALL,getSoundSource());
+						//? if >=26.4
+						//level().playSound(null, getX(),getY(),getZ(), SoundEvents.ANVIL_LAND,getSoundSource());
 						level().playSound(null, getX(),getY(),getZ(),ModSounds.STRONG_SHIELD_BREAK,getSoundSource());
 						int color = Color.WHITE.getRGB();
 						float power = 0.3f;

@@ -55,39 +55,39 @@ public class ModColors {
         tagTrimColors.put(ItemTags.PLANKS, WOOD);
 
         //? <26.2 {
-        trimColors.put(Ingredient.of(Items.BLACK_DYE), DyeColor.BLACK.getFireworkColor());
-        trimColors.put(Ingredient.of(Items.BLUE_DYE), DyeColor.BLUE.getFireworkColor());
-        trimColors.put(Ingredient.of(Items.BROWN_DYE), DyeColor.BROWN.getFireworkColor());
-        trimColors.put(Ingredient.of(Items.CYAN_DYE), DyeColor.CYAN.getFireworkColor());
-        trimColors.put(Ingredient.of(Items.GRAY_DYE), DyeColor.GRAY.getFireworkColor());
-        trimColors.put(Ingredient.of(Items.GREEN_DYE), DyeColor.GREEN.getFireworkColor());
-        trimColors.put(Ingredient.of(Items.LIGHT_BLUE_DYE), DyeColor.LIGHT_BLUE.getFireworkColor());
-        trimColors.put(Ingredient.of(Items.LIGHT_GRAY_DYE), DyeColor.LIGHT_GRAY.getFireworkColor());
-        trimColors.put(Ingredient.of(Items.LIME_DYE), DyeColor.LIME.getFireworkColor());
-        trimColors.put(Ingredient.of(Items.YELLOW_DYE), DyeColor.YELLOW.getFireworkColor());
-        trimColors.put(Ingredient.of(Items.WHITE_DYE), DyeColor.WHITE.getFireworkColor());
-        trimColors.put(Ingredient.of(Items.RED_DYE), DyeColor.RED.getFireworkColor());
-        trimColors.put(Ingredient.of(Items.PURPLE_DYE), DyeColor.PURPLE.getFireworkColor());
-        trimColors.put(Ingredient.of(Items.ORANGE_DYE), DyeColor.ORANGE.getFireworkColor());
-        trimColors.put(Ingredient.of(Items.MAGENTA_DYE), DyeColor.MAGENTA.getFireworkColor());
-        trimColors.put(Ingredient.of(Items.PINK_DYE), DyeColor.PINK.getFireworkColor());
+            trimColors.put(Ingredient.of(Items.BLACK_DYE), Color.BLACK.getRGB());
+        trimColors.put(Ingredient.of(Items.BLUE_DYE), Color.BLUE.getRGB());
+        trimColors.put(Ingredient.of(Items.BROWN_DYE), new Color(149, 85, 46,255).getRGB());
+        trimColors.put(Ingredient.of(Items.CYAN_DYE), Color.CYAN.getRGB());
+        trimColors.put(Ingredient.of(Items.GRAY_DYE), Color.GRAY.getRGB());
+        trimColors.put(Ingredient.of(Items.GREEN_DYE), Color.GREEN.getRGB());
+        trimColors.put(Ingredient.of(Items.LIGHT_BLUE_DYE), Color.BLUE.brighter().brighter().getRGB());
+        trimColors.put(Ingredient.of(Items.LIGHT_GRAY_DYE), Color.LIGHT_GRAY.getRGB());
+        trimColors.put(Ingredient.of(Items.LIME_DYE), Color.GREEN.getRGB());
+        trimColors.put(Ingredient.of(Items.YELLOW_DYE), Color.YELLOW.getRGB());
+        trimColors.put(Ingredient.of(Items.WHITE_DYE), Color.WHITE.getRGB());
+        trimColors.put(Ingredient.of(Items.RED_DYE), Color.RED.getRGB());
+        trimColors.put(Ingredient.of(Items.PURPLE_DYE), Color.MAGENTA.darker().getRGB());
+        trimColors.put(Ingredient.of(Items.ORANGE_DYE), Color.ORANGE.getRGB());
+        trimColors.put(Ingredient.of(Items.MAGENTA_DYE), Color.MAGENTA.getRGB());
+        trimColors.put(Ingredient.of(Items.PINK_DYE), Color.PINK.getRGB());
         //? } else {
-        /*trimColors.put(Ingredient.of(Items.DYE.black()), DyeColor.BLACK.getFireworkColor());
-        trimColors.put(Ingredient.of(Items.DYE.blue()), DyeColor.BLUE.getFireworkColor());
-        trimColors.put(Ingredient.of(Items.DYE.brown()), DyeColor.BROWN.getFireworkColor());
-        trimColors.put(Ingredient.of(Items.DYE.cyan()), DyeColor.CYAN.getFireworkColor());
-        trimColors.put(Ingredient.of(Items.DYE.gray()), DyeColor.GRAY.getFireworkColor());
-        trimColors.put(Ingredient.of(Items.DYE.green()), DyeColor.GREEN.getFireworkColor());
-        trimColors.put(Ingredient.of(Items.DYE.lightBlue()), DyeColor.LIGHT_BLUE.getFireworkColor());
-        trimColors.put(Ingredient.of(Items.DYE.lightGray()), DyeColor.LIGHT_GRAY.getFireworkColor());
-        trimColors.put(Ingredient.of(Items.DYE.lime()), DyeColor.LIME.getFireworkColor());
-        trimColors.put(Ingredient.of(Items.DYE.yellow()), DyeColor.YELLOW.getFireworkColor());
-        trimColors.put(Ingredient.of(Items.DYE.white()), DyeColor.WHITE.getFireworkColor());
-        trimColors.put(Ingredient.of(Items.DYE.red()), DyeColor.RED.getFireworkColor());
-        trimColors.put(Ingredient.of(Items.DYE.purple()), DyeColor.PURPLE.getFireworkColor());
-        trimColors.put(Ingredient.of(Items.DYE.orange()), DyeColor.ORANGE.getFireworkColor());
-        trimColors.put(Ingredient.of(Items.DYE.magenta()), DyeColor.MAGENTA.getFireworkColor());
-        trimColors.put(Ingredient.of(Items.DYE.pink()), DyeColor.PINK.getFireworkColor());
+        /*trimColors.put(Ingredient.of(Items.DYE.black()), Color.BLACK.getRGB());
+        trimColors.put(Ingredient.of(Items.DYE.blue()), Color.BLUE.getRGB());
+        trimColors.put(Ingredient.of(Items.DYE.brown()), new Color(149, 85, 46,255).getRGB());
+        trimColors.put(Ingredient.of(Items.DYE.cyan()), Color.CYAN.getRGB());
+        trimColors.put(Ingredient.of(Items.DYE.gray()), Color.GRAY.getRGB());
+        trimColors.put(Ingredient.of(Items.DYE.green()), Color.GREEN.getRGB());
+        trimColors.put(Ingredient.of(Items.DYE.lightBlue()), Color.BLUE.brighter().brighter().getRGB());
+        trimColors.put(Ingredient.of(Items.DYE.lightGray()), Color.LIGHT_GRAY.getRGB());
+        trimColors.put(Ingredient.of(Items.DYE.lime()), Color.GREEN.getRGB());
+        trimColors.put(Ingredient.of(Items.DYE.yellow()), Color.YELLOW.getRGB());
+        trimColors.put(Ingredient.of(Items.DYE.white()), Color.WHITE.getRGB());
+        trimColors.put(Ingredient.of(Items.DYE.red()), Color.RED.getRGB());
+        trimColors.put(Ingredient.of(Items.DYE.purple()), Color.MAGENTA.darker().getRGB());
+        trimColors.put(Ingredient.of(Items.DYE.orange()), Color.ORANGE.getRGB());
+        trimColors.put(Ingredient.of(Items.DYE.magenta()), Color.MAGENTA.getRGB());
+        trimColors.put(Ingredient.of(Items.DYE.pink()), Color.PINK.getRGB());
         *///? }
     }
 }

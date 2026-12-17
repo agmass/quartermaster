@@ -21,6 +21,8 @@ import net.fabricmc.fabric.api.client.rendering.v1.RenderStateDataKey;
 import net.fabricmc.fabric.api.client.rendering.v1.hud.HudElementRegistry;
 import net.fabricmc.fabric.api.client.rendering.v1.hud.VanillaHudElements;
 import net.minecraft.client.KeyMapping;
+//? if >=26.4
+//import net.minecraft.client.core.registries.BuiltInClientRegistries;
 import net.minecraft.client.model.geom.ModelPart;
 import net.minecraft.client.model.geom.builders.LayerDefinition;
 import net.minecraft.client.renderer.entity.EntityRenderers;
@@ -66,9 +68,15 @@ public class QuartermasterClient implements ClientModInitializer {
 	public void onInitializeClient() {
 		// This entrypoint is suitable for setting up client-specific logic, such as rendering.
 
-		EntityRenderers.register(ModEntities.GUNPOWDER, GunpowderEntityRenderer::new);
+		EntityRenderers.register(
+				//? if >=26.4
+				//BuiltInClientRegistries.ENTITY_RENDERER,
+				ModEntities.GUNPOWDER, GunpowderEntityRenderer::new);
 
-		EntityRenderers.register(ModEntities.GREATAXE_PROJECTILE, GreataxeProjectileEntityRenderer::new);
+		EntityRenderers.register(
+				//? if >=26.4
+				//BuiltInClientRegistries.ENTITY_RENDERER,
+				ModEntities.GREATAXE_PROJECTILE, GreataxeProjectileEntityRenderer::new);
 
 		firstPersonHands = HandsModel.createBodyLayer();
 		handsRoot =QuartermasterClient.firstPersonHands.bakeRoot();

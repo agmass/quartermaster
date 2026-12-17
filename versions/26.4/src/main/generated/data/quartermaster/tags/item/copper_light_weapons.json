@@ -1,0 +1,24 @@
+{
+  "values": [
+    {
+      "id": "quartermaster:copper_rapier",
+      "required": false
+    },
+    {
+      "id": "quartermaster:copper_cutlass",
+      "required": false
+    },
+    {
+      "id": "quartermaster:copper_estoc",
+      "required": false
+    },
+    {
+      "id": "quartermaster:copper_sickle",
+      "required": false
+    },
+    {
+      "id": "minecraft:copper_sword",
+      "required": false
+    }
+  ]
+}
